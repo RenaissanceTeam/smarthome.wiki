@@ -1,1 +1,1 @@
-* API for IoT devices
+* [API for IoT devices](https://github.com/RenaissanceTeam/smarthome/wiki/API-for-IoT-devices)
